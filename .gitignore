@@ -1,0 +1,15 @@
+# Node/React
+**/node_modules/
+**/dist/
+**/build/
+**/.next/
+**/.vite/
+
+# Python
+**/__pycache__/
+**/.venv/
+
+# Java/Gradle
+**/build/
+**/out/
+**/bin/
